@@ -1,0 +1,48 @@
+body {
+    margin: 0; padding: 0;
+    background-color: #2a0052;
+    font-family: 'Segoe UI', sans-serif;
+    color: white; overflow-x: hidden;
+}
+
+.page { display: none; min-height: 100vh; width: 100%; justify-content: center; align-items: center; flex-direction: column; }
+.active { display: flex; }
+
+/* ستايل الكارت الأبيض */
+.login-card {
+    background: white; width: 85%; max-width: 360px;
+    padding: 40px 20px; border-radius: 45px;
+    text-align: center; color: #333;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+.year-badge {
+    background: linear-gradient(45deg, #f09, #3cf);
+    color: white; padding: 6px 30px; border-radius: 20px;
+    display: inline-block; font-size: 22px; font-weight: bold;
+}
+
+.brand-name { font-family: 'Cursive', sans-serif; color: #d04ed6; font-size: 45px; margin: 15px 0; }
+
+input {
+    width: 80%; padding: 15px; border-radius: 30px; border: 1px solid #eee;
+    background: #f9f9f9; text-align: center; font-size: 20px; margin: 20px 0; outline: none;
+}
+
+.unlock-btn {
+    background: linear-gradient(to right, #ff217a, #9c27b0);
+    color: white; border: none; padding: 15px 60px;
+    border-radius: 40px; font-size: 18px; font-weight: bold; cursor: pointer;
+}
+
+/* الصفحة الداخلية */
+#main-content { background: linear-gradient(180deg, #2a0052 0%, #6a1b9a 100%); padding-top: 50px; }
+.glass-card { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); padding: 25px; border-radius: 25px; width: 90%; margin: 20px auto; }
+.memory-box { background: white; color: #333; padding: 15px; border-radius: 20px; width: 90%; margin-bottom: 30px; }
+.memory-img { width: 100%; border-radius: 15px; margin-top: 10px; }
+
+/* اللمبات الملونة */
+.top-lights { position: fixed; top: 0; width: 100%; display: flex; justify-content: space-around; padding: 10px; }
+.bulb { width: 15px; height: 15px; border-radius: 50%; box-shadow: 0 0 15px white; animation: flash 0.8s infinite alternate; }
+.p { background: #ff00ff; } .y { background: #ffff00; animation-delay: 0.2s; } .b { background: #00ffff; animation-delay: 0.4s; }
+@keyframes flash { from { opacity: 0.3; } to { opacity: 1; } }
